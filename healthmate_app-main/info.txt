@@ -1,0 +1,23 @@
+lib/
+├── features/
+│   └── health_records/
+│       ├── models/
+│       ├── screens/
+│       ├── widgets/
+│       └── providers/
+├── database/
+├── utils/
+└── main.dart
+
+• here file structure
+
+lib/
+ └── features/
+      └── health_records/
+           ├── models/
+           │    └── health_record.dart
+           ├── providers/
+           │    └── health_provider.dart
+           └── screens/
+                ├── dashboard_screen.dart
+                └── record_list_screen.dart
